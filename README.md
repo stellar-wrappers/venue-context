@@ -66,6 +66,7 @@ const top = await fetchOrderbookTop(base, counter, {
 | `HorizonOrderbookResponse` | type | Raw Horizon orderbook payload. |
 | `VenueClientOptions` | type | `{ baseUrl?, fetchImpl? }`. |
 | `VenueError` | class | Error thrown on HTTP/network failure (with optional `status`). |
+| `stellarExpertUrl`, `stellarXUrl`, `lobstrUrl` | function | Explorer deep links. |
 
 ## Design notes
 
