@@ -1,23 +1,33 @@
 {
   "name": "@stellar-wrappers/venue-context",
   "version": "0.1.0",
-  "description": "Stellar venue context: DEX orderbook top-of-book for RWA wrappers. Context only — never a price input.",
+  "description": "Stellar venue context: DEX orderbook top-of-book for RWA wrappers. Context only \u2014 never a price input.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"
   },
-  "keywords": ["stellar", "rwa", "dex", "orderbook", "venue"],
+  "keywords": [
+    "stellar",
+    "rwa",
+    "dex",
+    "orderbook",
+    "venue"
+  ],
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.9.0",
     "vitest": "^2.0.0"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }
