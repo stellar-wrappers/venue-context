@@ -110,6 +110,8 @@ docs/           VENUE_CONTEXT.md (primer + D10 boundary)
 
 Docs index: [`docs/VENUE_CONTEXT.md`](docs/VENUE_CONTEXT.md).
 
+Organization docs site: <https://stellar-wrappers.github.io/>.
+
 ## Rules the code follows
 
 - The browser never calls Horizon directly; all access is server-side.
