@@ -1,6 +1,7 @@
 # @stellar-wrappers/venue-context
 
 [![CI](https://github.com/stellar-wrappers/venue-context/actions/workflows/ci.yml/badge.svg)](https://github.com/stellar-wrappers/venue-context/actions/workflows/ci.yml)
+[![Scorecard](https://github.com/stellar-wrappers/venue-context/actions/workflows/scorecard.yml/badge.svg)](https://github.com/stellar-wrappers/venue-context/actions/workflows/scorecard.yml)
 
 Stellar venue context: top-of-book from the Stellar DEX orderbook for a given
 asset pair. **Context only** — never used as a price input (decision D10).
@@ -126,4 +127,3 @@ reference price.
 ## License
 
 MIT
-EOF
